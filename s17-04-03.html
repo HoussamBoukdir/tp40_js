@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <label >Largeur: <input id="Largeur"></label>
+    <br>
+    <label >Longeur: <input id="Longeur"></label>
+    <br>
+    <label >Couleur: <input id="Couleur" type="color"></label>
+    <br>
+    <button onclick="Apply()">Appliquer</button>
+    <div>
+        <div id="div1"></div>
+    </div>
+    <script>
+        function Apply(){
+            let mydiv = document.getElementById("div1");
+            let largeur = document.getElementById("Largeur").value;
+            let longeur = document.getElementById("Longeur").value;
+            let couleur = document.getElementById("Couleur").value;
+            mydiv.style = `width:${largeur}px; height:${longeur}px; background-color:${couleur}`;
+        }
+    </script>
+</body>
+</html>
